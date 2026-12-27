@@ -1,6 +1,6 @@
 # OpenBGI NSP Packer
 
-- BGI / Ethornell Galgame 的 Nintendo Switch NSP 打包工具。程序不附带游戏文件或 `prod.keys`，请只使用自己合法拥有的内容。
+- BGI / Ethornell Galgame 的 Nintendo Switch NSP 打包工具。程序不附带游戏文件或 `prod.keys` ，请只使用自己合法拥有的内容。
 - 游戏本体文件与 `prod.keys` 由用户自行提供，不得随本仓库提交或公开分发。
 - 本工具不提供、不内置任何 Title Key / 游戏解密密钥；NSP 由用户自己的密钥签名/加密，
 
