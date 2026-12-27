@@ -1,0 +1,44 @@
+# ==== NEVER commit keys ====
+*.keys
+prod.keys
+keys.dat
+keys.txt
+*.key
+
+# ==== Build / staging / game outputs ====
+/build/
+/output/
+/tmp/
+**/tmp/
+*.o
+*.a
+*.res
+*.nsp
+*.nca
+*.ncz
+*.xci
+*.nsz
+*.xcz
+*.log
+
+# ==== OS / editor junk ====
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ==== Runtime-only binaries and release bundles (not source) ====
+*.exe
+assets/*.bin
+assets/*.nro
+assets/*.nso
+assets/*.npdm
+assets/*.nacp
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+/docs/*.png
+/third_party/hacBrewPack/mbedtls/tests/data_files/
+/third_party/hacBrewPack/sample_hbmenu_loader/icon_*.dat
+/dist/
