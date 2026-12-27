@@ -40,13 +40,8 @@
 - 本地修改：`main.c` 增加可选环境变量 `HBP_TITLE_VERSION` 以覆盖 CNMT 的
   `title_version`。详见 `third_party/hacBrewPack/PATCH_NOTES.md`。
 
-## 3. 本项目自制内容
 
-- `assets/default_icon.jpg`：本项目用 GDI+ 生成的 256×256 默认图标（OpenBGI NSP Packer
-  文字图标），无第三方图片素材。
-- `src/`、`build.bat`、文档等：GPL v2。
-
-## 4. 用户需自行确保合法的事项
+## 3. 用户需自行确保合法的事项
 
 - 游戏本体文件与 `prod.keys` 由用户自行提供，不得随本仓库提交或公开分发。
 - 本工具不提供、不内置任何 Title Key / 游戏解密密钥；NSP 由用户自己的密钥签名/加密，

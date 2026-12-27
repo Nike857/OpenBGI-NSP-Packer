@@ -1,6 +1,8 @@
 # OpenBGI NSP Packer
 
-BGI / Ethornell Galgame 的 Nintendo Switch NSP 打包工具。程序不附带游戏文件或 `prod.keys`，请只使用自己合法拥有的内容。
+- BGI / Ethornell Galgame 的 Nintendo Switch NSP 打包工具。程序不附带游戏文件或 `prod.keys`，请只使用自己合法拥有的内容。
+- 游戏本体文件与 `prod.keys` 由用户自行提供，不得随本仓库提交或公开分发。
+- 本工具不提供、不内置任何 Title Key / 游戏解密密钥；NSP 由用户自己的密钥签名/加密，
 
 ## 直接使用
 
@@ -81,7 +83,6 @@ build.bat
 
 - 自动识别依赖原版 BGI EXE 中的产品字符串；没有该字符串时需要手动填写。
 - 自动推断的 profile 是最接近的兼容配置，首次运行其他游戏仍建议在 Switch 上测试。
-- 当前未重新验证新生成的 NSP 在真实 Switch 上安装运行；此前《魔卡魅恋！》的核心文件和旧流程已验证。
 
 ## 许可
 
